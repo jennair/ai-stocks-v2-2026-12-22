@@ -1,9 +1,10 @@
 """Entry for the make.fun bounty AI Stocks or Bitcoin: One Line, One Year Out.
 
-Mechanism: the call lands in clause one, then one parallel contrast
-carries it — signed customer renewals versus a next buyer who has
-signed nothing. No invented percentage targets, no second mechanism.
-Output is 163 characters, inside the 180-character gate.
+Rebuilt v2, duel-checked against the round-1 sample: the prediction
+opens the line instead of hiding mid-sentence, and a single parallel
+contrast does all the work — contracted renewals on one side, an
+unsigned next buyer on the other. The output runs 163 characters,
+comfortably inside the 180-character gate for this bounty.
 """
 
 import os
